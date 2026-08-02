@@ -85,13 +85,13 @@ Performed SQL analysis to answer business questions such as:
 
 ### 📊 Executive Dashboard
 
-![Executive Dashboard](Dashboard_images/Dashboard_page1.png)
+![Executive Dashboard](dashboard_images/Dashboard_page1.png)
 
 ---
 
 ### 📊 Detailed Analysis Dashboard
 
-![Detailed Analysis Dashboard](Dashboard_images/Dashboard_page2.png)
+![Detailed Analysis Dashboard](dashboard_images/Dashboard_page2.png)
 
 
 ## Dashboard Features
